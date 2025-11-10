@@ -1,0 +1,88 @@
+:root {
+    --background-color: #ffffff;
+    --text-color: #333333;
+    --border-color: #dddddd;
+    --button-background: #4caf50;
+    --button-text-color: #ffffff;
+}
+
+html.dark {
+    --background-color: #333333;
+    --text-color: #ffffff;
+    --border-color: #666666;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 1rem;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.estimation__heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.estimation__table {
+    margin-top: 1rem;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.estimation__row {
+    display: flex;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.estimation__cell {
+    padding: 0.5rem;
+    flex: 1;
+}
+
+.estimation__header .estimation__cell {
+    font-weight: bold;
+}
+
+.sub-task .estimation__cell:first-child {
+    padding-left: 2rem;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid var(--border-color);
+    background-color: transparent;
+    color: var(--text-color);
+}
+
+.estimation__add-task,
+.estimation__copy,
+.add-sub-task {
+    background-color: var(--button-background);
+    color: var(--button-text-color);
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+.add-sub-task {
+    margin-left: 1rem;
+    padding: 0.2rem 0.5rem;
+}
+
+.estimation__summary {
+    margin-top: 1rem;
+    text-align: right;
+}
