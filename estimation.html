@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Effort Estimation</title>
+    <link rel="stylesheet" type="text/css" href="styles/estimation.css" />
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="estimation__heading">
+                <h1>Effort Estimation</h1>
+                <a href="index.html">Time Tracker</a>
+            </div>
+            <div class="estimation__wrapper">
+                <div class="estimation__table">
+                    <div class="estimation__row estimation__header">
+                        <div class="estimation__cell">Task</div>
+                        <div class="estimation__cell">Hours</div>
+                    </div>
+                </div>
+                <button class="estimation__add-task">Add Task</button>
+            </div>
+            <div class="estimation__summary">
+                <div class="estimation__total">
+                    <span>Total Efforts:</span>
+                    <span id="total-hours">0</span> hours
+                </div>
+                <button class="estimation__copy">Copy Estimation</button>
+            </div>
+        </div>
+    </main>
+    <script src="scripts/estimation.js"></script>
+</body>
+</html>
